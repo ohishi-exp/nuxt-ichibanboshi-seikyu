@@ -1,6 +1,6 @@
 // nitro scheduled task: 経産省 軽油価格を最新週次から自動取込 + LINE WORKS 通知。Refs #11 (#2)
 //
-// nuxt.config の scheduledTasks (`5,15,25 5 * * 3` = 水曜 14:05/14:15/14:25 JST) で起動する。
+// nuxt.config の scheduledTasks (`5,15,25 5 * * WED` = 水曜 14:05/14:15/14:25 JST) で起動する。
 // 取得後不要 (dedup) により、新ファイルが出た 1 回だけ取込 + 通知し残りは no-op。
 //
 // Cloudflare Workers の binding は scheduled context では H3 event 経由で取れないため、

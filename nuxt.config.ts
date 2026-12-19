@@ -47,7 +47,7 @@ export default defineNuxtConfig({
     experimental: { tasks: true },
     scheduledTasks: {
       // task 名は server/tasks/ からのパス由来 (server/tasks/diesel-import.ts → 'diesel-import')。
-      '5,15,25 5 * * 3': ['diesel-import'],
+      '5,15,25 5 * * WED': ['diesel-import'],
     },
   },
 
