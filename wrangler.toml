@@ -14,8 +14,9 @@ enabled = true
 # 軽油価格 自動取込 cron。水曜 14:05/14:15/14:25 JST (= UTC 05:05/05:15/05:25)。
 # nuxt.config の nitro.scheduledTasks と同式。公表直後に最大 3 回叩き、新ファイルが
 # 出た 1 回だけ取込 + LINE WORKS 通知 (取得後不要 = diesel_import_state の dedup)。
+# 曜日は名前で書く。Cloudflare の数字は 1 = 日曜なので、3 だと火曜になる。
 [triggers]
-crons = ["5,15,25 5 * * 3"]
+crons = ["5,15,25 5 * * WED"]
 
 # single-env (staging = prod)。PR を上げると CI がこの live worker に deploy する。
 [[routes]]
